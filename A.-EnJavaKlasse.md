@@ -7,3 +7,12 @@ public class EnJavaKlasse01 {
    }
 }
 ```
+## EnJavaKlasse02.java
+```java
+package no.uia.is202;
+public class EnJavaKlasse01 {
+   public static void main(String[] args) {
+       System.out.println("<html><body><h1>Genererer HTML i et Java program</h1></body></html>");
+   }
+}
+```
