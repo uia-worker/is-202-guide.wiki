@@ -1,3 +1,5 @@
+[1. Kompilering og utførelse av Java programmer](https://github.com/uia-worker/is-202-guide/wiki/A.-EnJavaKlasse)
+
 Først er det definert og beskrevet et eksperiment relatert til kompilering av Java programmer med 4 forskjellige fremgangsmåter, som alle trenger spesielle verktøy. Skal utvides med anbefalt kildekodestruktur som spesifisert i dokumentasjonen for Tomcat 10 (Application Developer's Guide, 2021). 
 
 Etterpå en det gjort et forsøk på en generell installasjonsguide. En balanse mellom detaljer og overordnet beskrivelse av installasjonsprosesser etterstrebes. Docker installasjon mangler foreløpig ...
