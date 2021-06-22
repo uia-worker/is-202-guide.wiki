@@ -1,1 +1,9 @@
-Welcome to the is-202-guide wiki!
+Først er det definert og beskrevet et eksperiment relatert til kompilering av Java programmer med 4 forskjellige fremgangsmåter, som alle trenger spesielle verktøy. Skal utvides med anbefalt kildekodestruktur som spesifisert i dokumentasjonen for Tomcat 10 (Application Developer's Guide, 2021). 
+
+Etterpå en det gjort et forsøk på en generell installasjonsguide. En balanse mellom detaljer og overordnet beskrivelse av installasjonsprosesser etterstrebes. Docker installasjon mangler foreløpig ...
+
+I tillegg er det foreløpig spesifisert noen eksempelkode. 
+
+Referanser
+
+Applications Developer's Guide. Source organization. (2021, June 8). Apache Tomcat. https://tomcat.apache.org/tomcat-10.0-doc/appdev/source.html
