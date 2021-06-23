@@ -5,7 +5,7 @@
 * inneholder en .jar fil
 
 ## POM fil 
-* inneholder elementer
+* `<project> ... </project>`inneholder elementer:
   * informasjon om hierarki i pakkesystemet `<parent> ... </parent>`
   * artifactId
   * name
