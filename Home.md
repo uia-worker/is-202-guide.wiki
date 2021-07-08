@@ -13,3 +13,5 @@ I tillegg er det foreløpig spesifisert noen eksempelkode.
 **Referanser**
 
 Application Developer's Guide. Source organization. (2021, June 8). Apache Tomcat. https://tomcat.apache.org/tomcat-10.0-doc/appdev/source.html
+
+Simple HTTP Server in Java. https://commandlinefanatic.com/cgi-bin/showarticle.cgi?article=art076
